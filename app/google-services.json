@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456299432287",
+    "project_id": "music-ced20",
+    "storage_bucket": "music-ced20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456299432287:android:be07b4f003946dade98eea",
+        "android_client_info": {
+          "package_name": "com.example.music"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF7KiMdPTZmlSNXpoxUmD43spLm3S9deY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_play">Phát nhạc</string>
+    <string name="desc_pause">Tạm dừng</string>
+    <string name="desc_next">Bài tiếp </string>
+    <string name="desc_prev">Bài trước</string>
+    <string name="desc_playlist">Danh sách phát </string>
+    <string name="desc_collapse_player">Thu nhỏ trình phát nhạc</string>
+    <string name="desc_avatar">Ảnh đại diện</string>
+    <string name="desc_menu">Menu</string>
+</resources>
